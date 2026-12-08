@@ -15,7 +15,7 @@ export const isAdmin = (email: string | null | undefined): boolean => {
 export const DEFAULT_PRODUCT_IMAGE = '/src/assets/images/prod_yamaha_keyboard_1795532845708.jpg';
 export const DEFAULT_LOGO_IMAGE = '/images/logo.svg';
 export const DEFAULT_HERO_IMAGE = '/src/assets/images/hero_products_showroom_1795532851950.jpg';
-export const DEFAULT_CEO_IMAGE = '/src/assets/images/hero_keyboard_player_1795454633193.jpg';
+export const DEFAULT_CEO_IMAGE = '/assets/aistudio/WhatsApp_Image_2026-12-08_at_9.44.47_AM_ff5b661f.jpeg';
 
 export const PAGE_HERO_IMAGES = {
   about: '/src/assets/images/hero_about_showroom_1795532852079.jpg',

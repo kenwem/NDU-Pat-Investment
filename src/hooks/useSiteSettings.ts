@@ -86,6 +86,11 @@ export function isDefaultOrEmpty(url: string | undefined): boolean {
   );
 }
 
+function isLegacyCeoOrEmpty(url: string | undefined): boolean {
+  if (isDefaultOrEmpty(url)) return true;
+  return url!.trim() === '/src/assets/images/hero_keyboard_player_1795454633193.jpg';
+}
+
 const CACHE_KEY = `site_settings_cache_${siteId}`;
 
 export function useSiteSettings() {
@@ -106,7 +111,7 @@ export function useSiteSettings() {
           heroBgUrl: isDefaultOrEmpty(parsed.heroBgUrl)
             ? defaultSettings.heroBgUrl
             : parsed.heroBgUrl!,
-          ceoPhotoUrl: isDefaultOrEmpty(parsed.ceoPhotoUrl)
+          ceoPhotoUrl: isLegacyCeoOrEmpty(parsed.ceoPhotoUrl)
             ? defaultSettings.ceoPhotoUrl
             : parsed.ceoPhotoUrl!,
         };
@@ -149,7 +154,7 @@ export function useSiteSettings() {
             blogBgUrl: isDefaultOrEmpty(data.blogBgUrl)
               ? defaultSettings.blogBgUrl
               : ensureDirectImgur(data.blogBgUrl!),
-            ceoPhotoUrl: isDefaultOrEmpty(data.ceoPhotoUrl)
+            ceoPhotoUrl: isLegacyCeoOrEmpty(data.ceoPhotoUrl)
               ? defaultSettings.ceoPhotoUrl
               : ensureDirectImgur(data.ceoPhotoUrl!),
             copyrightText: data.copyrightText || defaultSettings.copyrightText,

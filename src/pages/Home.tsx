@@ -288,7 +288,7 @@ export default function Home() {
       <section className="bg-white py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
-            <div className="relative max-w-md mx-auto lg:mx-0 w-full">
+            <div className="relative max-w-lg mx-auto lg:mx-0 w-full">
               <div className="absolute -inset-4 bg-lime-100 rounded-3xl -rotate-3" />
               <img
                 src={settings.ceoPhotoUrl || DEFAULT_CEO_IMAGE}
@@ -297,7 +297,7 @@ export default function Home() {
                 onError={(e) => {
                   e.currentTarget.src = DEFAULT_CEO_IMAGE;
                 }}
-                className="relative w-full aspect-[4/5] object-cover rounded-3xl shadow-xl border border-stone-100"
+                className="relative w-full aspect-[4/3] object-cover object-top rounded-3xl shadow-xl border border-stone-100"
               />
               <div className="relative sm:absolute sm:-bottom-6 sm:-right-6 mt-4 sm:mt-0 bg-white rounded-2xl shadow-xl border border-stone-100 p-4 max-w-xs">
                 <div className="flex items-center gap-2 mb-1">

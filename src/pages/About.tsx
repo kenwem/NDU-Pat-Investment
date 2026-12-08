@@ -93,18 +93,19 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left 5 Columns */}
             <div className="lg:col-span-5 space-y-8">
-              <div className="relative rounded-3xl overflow-hidden shadow-xl border border-stone-100 aspect-[3/4] bg-stone-900">
-                <img
-                  src={settings.ceoPhotoUrl || DEFAULT_CEO_IMAGE}
-                  alt={BRAND_INFO.founderName}
-                  referrerPolicy="no-referrer"
-                  onError={(e) => {
-                    e.currentTarget.src = DEFAULT_CEO_IMAGE;
-                  }}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/20 to-transparent" />
-                <div className="absolute bottom-6 left-6 right-6 text-white">
+              <div className="rounded-3xl overflow-hidden shadow-xl border border-stone-100 bg-stone-900">
+                <div className="aspect-[4/3] w-full overflow-hidden">
+                  <img
+                    src={settings.ceoPhotoUrl || DEFAULT_CEO_IMAGE}
+                    alt={BRAND_INFO.founderName}
+                    referrerPolicy="no-referrer"
+                    onError={(e) => {
+                      e.currentTarget.src = DEFAULT_CEO_IMAGE;
+                    }}
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div className="px-6 py-5 bg-stone-900 text-white">
                   <h2 className="text-2xl font-extrabold">{BRAND_INFO.founderName}</h2>
                   <p className="text-lime-400 text-sm font-semibold">{BRAND_INFO.founderRole}</p>
                 </div>
